@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+
+/* Main Page */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* =========================
+   LEFT SECTION
+========================= */
+
+.login-left {
+    width: 50%;
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffd6e5
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px;
+}
+
+
+.brand-section {
+    max-width: 500px;
+}
+
+
+.brand-name {
+    font-size: 42px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+
+.brand-name span {
+    color: #e75480;
+}
+
+
+.brand-section h2 {
+    font-size: 45px;
+    line-height: 1.2;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+
+.brand-section p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #666;
+    max-width: 420px;
+}
+
+
+/* =========================
+   RIGHT SECTION
+========================= */
+
+.login-right {
+    width: 50%;
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+/* Login Card */
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+}
+
+
+/* Heading */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+.heart-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background-color: #ffe4ed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e75480;
+
+    font-size: 30px;
+}
+
+
+.login-heading h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+.login-heading p {
+    color: #888;
+    font-size: 15px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-group-custom {
+    margin-bottom: 20px;
+}
+
+
+.input-group-custom label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #444;
+
+    margin-bottom: 8px;
+}
+
+
+.input-group-custom input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.input-group-custom input:focus {
+    border-color: #e75480;
+
+    box-shadow: 0 0 0 3px rgba(231, 84, 128, 0.12);
+}
+
+
+.input-group-custom input::placeholder {
+    color: #aaa;
+}
+
+
+/* =========================
+   FORGOT PASSWORD
+========================= */
+
+.forgot-password {
+    text-align: right;
+
+    margin-bottom: 25px;
+}
+
+
+.forgot-password a {
+    color: #e75480;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #e75480;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.login-button:hover {
+    background-color: #d94370;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   REGISTER
+========================= */
+
+.register-text {
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+.register-text a {
+    color: #e75480;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    margin-left: 5px;
+}
+
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .login-page {
+        flex-direction: column;
+    }
+
+    .login-left {
+        width: 100%;
+        min-height: 35vh;
+
+        padding: 40px 25px;
+    }
+
+    .brand-section {
+        text-align: center;
+    }
+
+    .brand-name {
+        margin-bottom: 20px;
+        font-size: 34px;
+    }
+
+    .brand-section h2 {
+        font-size: 30px;
+    }
+
+    .brand-section p {
+        margin: auto;
+    }
+
+    .login-right {
+        width: 100%;
+        min-height: 65vh;
+
+        padding: 30px 20px;
+    }
+
+}
